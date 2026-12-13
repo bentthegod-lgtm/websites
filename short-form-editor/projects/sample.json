@@ -1,0 +1,38 @@
+{
+  "video": {
+    "src": "https://remotion.media/video.mp4",
+    "volume": 1
+  },
+  "layout": {
+    "videoTop": 470,
+    "videoHeight": 810,
+    "background": { "type": "blur", "blur": 46, "darken": 0.45 }
+  },
+  "title": {
+    "line1": "Returning a mattress\nafter two years",
+    "line2": "Every stain is “a feature”",
+    "line1Style": { "background": "#FFFFFF", "color": "#000000" },
+    "line2Style": { "background": "#D7191F", "color": "#FFFFFF" }
+  },
+  "captions": {
+    "speakers": {
+      "CLERK": { "pillColor": "#E0262B", "boxed": true }
+    },
+    "items": [
+      { "start": 0.2, "end": 1.6, "text": "WITH ALL THESE STAINS," },
+      { "start": 1.6, "end": 3.0, "text": "THEY AIN'T GONNA TAKE IT BACK." },
+      { "start": 3.2, "end": 4.4, "text": "IT'S A *FEATURE*." },
+      { "start": 5.0, "end": 6.4, "text": "SEE, IT STILL HAS THE TAG.", "highlight": ["tag"] },
+      { "start": 6.6, "end": 8.0, "text": "Sir, we don't sell mattresses.", "speaker": "CLERK" },
+      { "start": 8.2, "end": 9.8, "text": "YEAH, I GOT YOU.", "highlight": [{ "word": "got", "color": "#FFD400" }] }
+    ]
+  },
+  "edit": {
+    "cuts": [
+      { "from": 0, "to": 4.5 },
+      { "from": 5, "to": 10 }
+    ],
+    "cutaways": [{ "at": 1.2, "from": 7.5, "duration": 0.9 }],
+    "zooms": [{ "at": 3.2, "duration": 0.8, "scale": 1.15, "originY": 40 }]
+  }
+}
